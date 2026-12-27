@@ -57,7 +57,7 @@ jobs:
           chmod +x osv-scanner
           ./osv-scanner scan source -L pom.xml
       - name: Secrets dans l'historique
-        uses: trufflesecurity/trufflehog@ddc015e5ed99942b2253d8ea16a0586a01ef2ab1 # v3.88.0
+        uses: trufflesecurity/trufflehog@3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47 # v3.101.0
         with:
           version: 3.88.0
           extra_args: --only-verified
